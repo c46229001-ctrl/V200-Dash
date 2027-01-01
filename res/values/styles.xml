@@ -1,0 +1,1 @@
+<resources><style name="Dash" parent="android:style/Theme.Material.NoActionBar.Fullscreen"><item name="android:colorAccent">#63EF95</item><item name="android:windowBackground">#101215</item></style></resources>

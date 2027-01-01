@@ -1,0 +1,29 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.v200" android:versionCode="80" android:versionName="2.59">
+<uses-sdk android:minSdkVersion="27" android:targetSdkVersion="29"/>
+<uses-permission android:name="android.permission.BLUETOOTH"/>
+<uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+<uses-feature android:name="android.hardware.usb.host" android:required="false"/>
+<application android:label="V200 Dash" android:allowBackup="false" android:icon="@drawable/dial" android:theme="@style/Dash">
+<service android:name=".DashService" android:exported="false" android:stopWithTask="false" android:foregroundServiceType="connectedDevice"/>
+<activity android:name=".Main" android:screenOrientation="sensorLandscape" android:exported="true" android:launchMode="singleTask" android:configChanges="orientation|screenSize|keyboardHidden">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+<intent-filter><action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"/></intent-filter>
+<meta-data android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" android:resource="@xml/v200"/>
+</activity></application></manifest>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

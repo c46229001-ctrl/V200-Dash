@@ -1,0 +1,4 @@
+Source: https://github.com/OBDb/Mitsubishi-Outlander-PHEV (snapshot downloaded 2026-12-03).
+Credit: OBDb contributors. Source data, derived CSV, address table and manifest licensed CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/ . License included. Changes: 2018 filtering, Torque equations/labels and route table.
+OBDb requests contact before shipping a product with its data (support@clutch.engineering).
